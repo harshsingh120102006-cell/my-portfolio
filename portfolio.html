@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsh Singh | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080d19;
+    color: white;
+}
+
+
+
+.home {
+    min-height: 100vh;
+    background:
+      linear-gradient(rgba(4,10,20,.65), rgba(4,10,20,.85)),
+      url("myphoto.jpg.jpeg") center 30% / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: rgba(0,0,0,.35);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    border: 1px solid transparent;
+    background: transparent;
+    color: white;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+nav button:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
+
+
+
+.intro {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    animation: fadeIn 1.5s ease;
+}
+
+.intro h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    text-shadow: 0 5px 20px black;
+}
+
+.intro h1 span {
+    color: #38bdf8;
+}
+
+.intro p {
+    margin: 15px 0 25px;
+    font-size: 18px;
+    color: #e2e8f0;
+}
+
+.explore {
+    padding: 14px 30px;
+    background: #38bdf8;
+    color: #06111e;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.explore:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #38bdf8;
+}
+
+
+
+.letter-section {
+    display: none;
+    min-height: 100vh;
+    padding: 60px 15px;
+    background: radial-gradient(circle, #172b42, #080d19);
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.letter-section.show {
+    display: flex;
+}
+
+
+
+.envelope {
+    position: relative;
+    width: min(350px, 85vw);
+    height: 220px;
+    background: #254c70;
+    margin-top: 100px;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 15px 40px #0009;
+}
+
+.flap {
+    position: absolute;
+    inset: 0;
+    background: #3979a9;
+    clip-path: polygon(0 0, 100% 0, 50% 58%);
+    transform-origin: top;
+    transition: transform .8s;
+    z-index: 3;
+}
+
+.envelope.open .flap {
+    transform: rotateX(180deg);
+}
+
+.envelope::after {
+    content: "✉";
+    position: absolute;
+    font-size: 55px;
+    color: white;
+    top: 75px;
+    left: 43%;
+}
+
+.tap {
+    position: absolute;
+    bottom: -50px;
+    width: 100%;
+    text-align: center;
+    color: #94a3b8;
+}
+
+
+
+.letter {
+    display: none;
+    width: min(800px, 95%);
+    background: #fffdf5;
+    color: #263445;
+    padding: 45px;
+    border-radius: 5px;
+    box-shadow: 0 20px 60px #0009;
+    animation: letterOpen 1s ease;
+    line-height: 1.8;
+}
+
+.letter.show {
+    display: block;
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: translateY(100px) scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.letter h2 {
+    font-size: 30px;
+    color: #075985;
+    margin: 15px 0;
+}
+
+.letter h3 {
+    color: #0369a1;
+    margin-top: 25px;
+}
+
+.letter p {
+    margin: 10px 0;
+}
+
+.letter hr {
+    border: 0;
+    border-top: 1px solid #d5dce4;
+    margin: 20px 0;
+}
+
+.letter-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    display: block;
+    margin: 20px auto;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.skills span {
+    background: #e0f2fe;
+    color: #075985;
+    padding: 7px 15px;
+    border-radius: 20px;
+}
+
+.project {
+    background: #eff6ff;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #0284c7;
+}
+
+.letter a {
+    color: #0369a1;
+    font-weight: bold;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.back {
+    margin-top: 30px;
+    background: #075985;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back:hover {
+    background: #0284c7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #080d19;
+    color: #94a3b8;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav button {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="home" id="home">
+
+<header>
+    <div class="logo">HARSH SINGH.</div>
+
+    <nav>
+        <button onclick="openLetter('about')">About Me</button>
+        <button onclick="openLetter('education')">Education</button>
+        <button onclick="openLetter('skills')">Skills</button>
+        <button onclick="openLetter('projects')">Projects</button>
+        <button onclick="openLetter('contact')">Contact</button>
+    </nav>
+</header>
+
+<div class="intro">
+    <h1>Hello, I'm <span>Harsh Singh</span></h1>
+
+    <p>Computer Science Engineering Student | Aspiring Developer</p>
+
+    <button class="explore" onclick="openLetter('about')">
+        Open My Portfolio →
+    </button>
+</div>
+
+</div>
+
+
+
+<section class="letter-section" id="letterSection">
+
+    <div class="envelope" id="envelope" onclick="reveal()">
+        <div class="flap"></div>
+        <div class="tap">Click to open your letter ✉</div>
+    </div>
+
+    <article class="letter" id="letter">
+        <div id="letterContent"></div>
+
+        <button class="back" onclick="goHome()">
+            ← Back to Homepage
+        </button>
+    </article>
+
+</section>
+
+<footer>
+    © 2026 Harsh Singh | All Rights Reserved
+</footer>
+
+<script>
+
+/* ALL INFORMATION IS WRITTEN INSIDE THE LETTER */
+
+const data = {
+
+about: `
+    <p style="text-align:center">A PERSONAL INTRODUCTION</p>
+    <h2 style="text-align:center">About Me</h2>
+
+    <img src="myphoto.jpg.jpeg" class="letter-photo"
+         alt="Harsh Singh">
+
+    <h3>Dear Visitor,</h3>
+
+    <p>
+    Welcome to my portfolio! My name is Harsh Singh.
+    I am a Computer Science Engineering student with
+    a strong interest in programming, technology and
+    software development.
+    </p>
+
+    <p>
+    I enjoy learning new technologies, exploring
+    innovative ideas and solving real-world problems
+    through programming.
+    </p>
+
+    <hr>
+
+    <h3>My Education</h3>
+    <p><b>B.Tech:</b> Computer Science Engineering</p>
+    <p>University: RGPV</p>
+    <p><b>Class 12th:</b> ICSE - 88.5%</p>
+    <p><b>Class 10th:</b> ICSE - 85.5%</p>
+
+    <hr>
+
+    <h3>My Skills</h3>
+
+    <div class="skills">
+        <span>Java</span>
+        <span>C</span>
+        <span>C++</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Git</span>
+        <span>GitHub</span>
+    </div>
+
+    <hr>
+
+    <h3>My Vision</h3>
+    <p>
+    My goal is to become a skilled software developer,
+    continuously improve my technical abilities and
+    create meaningful digital solutions.
+    </p>
+
+    <p class="signature">
+    Thank you for visiting my portfolio.<br>
+    Regards,<br>
+    Harsh Singh
+    </p>
+`,
+
+education: `
+    <p>MY ACADEMIC JOURNEY</p>
+    <h2>Education</h2>
+
+    <h3>Bachelor of Technology</h3>
+    <p>Computer Science Engineering</p>
+    <p>Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)</p>
+    <p>Currently Pursuing</p>
+
+    <hr>
+
+    <h3>Senior Secondary Education</h3>
+    <p>Board: ICSE</p>
+    <p>Percentage: 88.5%</p>
+
+    <hr>
+
+    <h3>Secondary Education</h3>
+    <p>Board: ICSE</p>
+    <p>Percentage: 85.5%</p>
+
+    <p class="signature">Regards, Harsh Singh</p>
+`,
+
+skills: `
+    <p>MY TECHNICAL JOURNEY</p>
+    <h2>My Skills</h2>
+
+    <h3>Programming Languages</h3>
+
+    <div class="skills">
+        <span>Java</span>
+        <span>C</span>
+        <span>C++</span>
+    </div>
+
+    <h3>Web Development</h3>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+
+    <h3>Tools & Technologies</h3>
+
+    <div class="skills">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+    </div>
+
+    <h3>Core Concepts</h3>
+
+    <div class="skills">
+        <span>OOP</span>
+        <span>DBMS</span>
+        <span>Data Structures</span>
+        <span>Problem Solving</span>
+    </div>
+
+    <p class="signature">Always learning, always improving.<br>Harsh Singh</p>
+`,
+
+projects: `
+    <p>MY WORK AND CREATIONS</p>
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>1. Vidya Setu Foundation</h3>
+        <p>
+        An educational counselling platform designed
+        to connect students with educational guidance.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>2. Personal Portfolio Website</h3>
+        <p>
+        An interactive portfolio website created using
+        HTML, CSS and JavaScript.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>3. Java Programming Projects</h3>
+        <p>
+        Programming exercises involving OOP, arrays,
+        recursion and data structures.
+        </p>
+    </div>
+
+    <p class="signature">More projects coming soon!<br>Harsh Singh</p>
+`,
+
+contact: `
+    <p>LET'S CONNECT</p>
+    <h2>Contact Me</h2>
+
+    <h3>Dear Visitor,</h3>
+
+    <p>
+    Thank you for taking the time to explore my portfolio.
+    I would be happy to connect for collaborations,
+    learning opportunities and interesting projects.
+    </p>
+
+    <hr>
+
+    <h3>Email</h3>
+    <p>
+    <a href="mailto:harshsingh120102006@gmail.com">
+    harshsingh120102006@gmail.com</a>
+    </p>
+
+    <h3>Instagram</h3>
+    <p>
+    <a href="https://instagram.com/lalit69.9"
+       target="_blank">Visit My Instagram</a>
+    </p>
+
+    <h3>GitHub</h3>
+    <p>
+    <a href="https://github.com/harshsingh120102006-cell"
+       target="_blank">Visit My GitHub</a>
+    </p>
+
+    <h3>LinkedIn</h3>
+    <p>
+    <a href="https://linkedin.com/in/YOUR_USERNAME"
+       target="_blank">Visit My LinkedIn</a>
+    </p>
+
+    <p class="signature">
+    Looking forward to connecting with you.<br>
+    Regards,<br>
+    Harsh Singh
+    </p>
+`
+
+};
+
+let selected = "";
+
+function openLetter(section) {
+
+    selected = section;
+
+    document.getElementById("home").style.display = "none";
+
+    document.getElementById("letterSection").classList.add("show");
+
+    document.getElementById("envelope").style.display = "block";
+    document.getElementById("envelope").classList.remove("open");
+
+    document.getElementById("letter").classList.remove("show");
+
+    document.getElementById("letterContent").innerHTML = "";
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function reveal() {
+
+    if (!selected) return;
+
+    document.getElementById("envelope").classList.add("open");
+
+    setTimeout(() => {
+
+        document.getElementById("envelope").style.display = "none";
+
+        document.getElementById("letterContent").innerHTML =
+            data[selected];
+
+        document.getElementById("letter").classList.add("show");
+
+        document.getElementById("letter").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }, 700);
+}
+
+function goHome() {
+
+    document.getElementById("letterSection").classList.remove("show");
+
+    document.getElementById("home").style.display = "flex";
+
+    selected = "";
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+</script>
+
+</body>
+</html>
