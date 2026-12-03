@@ -1,0 +1,160 @@
+#hello {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+background-color: aliceblue;
+    font-weight: bolder;
+}
+
+#hello::selection {
+    color: rgba(218, 234, 39, 0.481);
+    background-color: rgb(4, 90, 18);
+}
+
+#arun {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   
+    color:hsl(101, 79%, 45%);
+    display: inline-block;
+     border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+background:linear-gradient(to right, rgb(237, 175, 6) ,rgb(247, 247, 236),green);
+    font-weight: bolder;
+}
+
+#arun::selection {
+    color: rgb(229, 198, 20);
+    background-color: rgb(28, 221, 61);
+}
+
+#ankit {
+    color: rgb(71, 71, 20);
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+background:linear-gradient(to right, rgb(237, 175, 6) ,rgb(247, 247, 236),green);
+    font-weight: bolder;
+
+}
+
+#ankit::selection {
+    color: rgb(228, 199, 35);
+    
+}
+#ankit:hover{
+    color: rgb(245, 157, 26);
+    background-color: darkkhaki;
+}
+
+#shivam {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+     border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+
+    font-weight: bolder;
+    background-color: aliceblue;
+}
+
+#shivam::selection {
+    color: rgb(214, 185, 20);
+    background-color: rgb(4, 90, 18);
+}
+
+#ashish {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 30px;
+    text-align: center;
+    border: 000.3px solid rgb(4, 90, 18);
+    border-radius: 2000px;
+    letter-spacing: -2px;
+    display: inline-block;
+    box-shadow: 5px 4px 10px red;
+background-color: aliceblue;
+}
+
+#ashish::selection {
+    color: rgb(214, 185, 20);
+    background-color: rgb(4, 90, 18);
+
+}
+
+#ashish:hover {
+    background-color: rgb(4, 90, 18);
+    color: rgb(214, 185, 20);
+}
+#css{
+    white-space: nowrap;
+text-align: left;
+    text-decoration: underline;
+    text-decoration-color: rgb(4, 90, 18);
+
+    border: 0.3px solid rgb(4, 90, 18);
+    border-radius: 2000px;
+    text-transform: capitalize;
+    box-shadow: 5px 4px 10px purple;
+    text-indent: 60px;
+    display: inline-block;
+    background-color: aliceblue;
+
+   
+}
+#css:hover{
+    color:fuchsia;
+    background-color:yellow;
+}
+#css:selection{
+    background-color: rgba(15, 243, 235, 0.697);
+}
+#adarsh{
+     border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+
+    font-weight: bolder;
+}
+#arun:hover {
+    background-color: rgb(4, 90, 18);
+    color: rgb(214, 185, 20);
+}
+
+
+button::selection{
+    border: 2px solid black;
+    border-radius: 300px;
+    color:fuchsia;
+    background-color:rgb(254, 254, 251);
+}
+button:hover{
+     background-color: rgb(4, 90, 18);
+    color: rgb(214, 185, 20);
+}
+button{
+     border: 2px solid black;
+    border-radius:300px;
+    border-start-end-radius: 400px;
+    display:inline-block;
+    box-shadow: 2px 4px 10px rgb(245, 157, 26);
+
+    font-weight: bolder;
+}
+body{
+   
+    background:linear-gradient(to right, rgb(237, 175, 6) ,rgb(247, 247, 236),green);
+}
+ 
